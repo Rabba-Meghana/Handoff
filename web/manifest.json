@@ -1,12 +1,12 @@
 {
-    "name": "handoff",
-    "short_name": "handoff",
+    "name": "Handoff",
+    "short_name": "Handoff",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#FFFFFF",
+    "theme_color": "#111827",
+    "description": "A Flutter/Dart marketplace operations case study with listing review, audit logs, and dispatch batching.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
